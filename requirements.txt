@@ -1,0 +1,25 @@
+# Frontend
+streamlit
+
+# Data Processing
+pandas
+numpy
+
+# Data Visualization
+matplotlib
+seaborn
+plotly
+
+# Machine Learning
+scikit-learn
+xgboost
+imbalanced-learn
+
+# Explainable AI
+shap
+
+# Model Management
+joblib
+
+# Dataset Support
+openpyxl
