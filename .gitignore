@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data files (keep raw and processed datasets local)
+data/raw/
+data/processed/
+*.csv
